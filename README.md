@@ -1,12 +1,11 @@
-<!-- Header banner: upload your image to this repo as header.png -->
 <img src="./header.png" width="100%" alt="pixel art desk with a computer, plants and mushrooms" />
 
 <p align="center">
-  <img src="./name.png" width="70%" alt="Sanjana Anil Menon" />
+  <img src="./name.png" width="85%" alt="Sanjana Anil Menon" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&pause=1200&color=F2A7C9&center=true&vCenter=true&width=520&lines=Java+%C2%B7+Spring+Boot+%C2%B7+React" alt="typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&pause=1200&color=F2A7C9&center=true&vCenter=true&width=520&lines=Java+%C2%B7+Spring+Boot+%C2%B7+React+%C2%B7+Microservices" alt="typing intro" />
 </p>
 
 <p align="center">
@@ -17,11 +16,11 @@
 
 <p align="center">______________________________</p>
 
-### <img src="./icons/mushroom.png" height="24" align="top" />&nbsp; whoami
+### <img src="./icons/mushroom.png" height="24" align="top" />&nbsp; from my desk
 
-I'm **Sanjana**, a backend engineer who spent **2 years at Oracle** building modules for **NetSuite Analytics Warehouse**. I like systems that are secure and well tested.
+I'm Sanjana. I spent two years at **Oracle** on the NetSuite Analytics Warehouse team, mostly writing **Spring Boot** services and keeping a very large test suite green.
 
-These days I'm building a **luxury fashion trend intelligence platform**, where my two worlds (code and couture) meet. Third-culture kid: grew up in Kuwait, now in Bengaluru. Open to **backend and full-stack roles** 🍄.
+Right now I'm building a backend that tracks **luxury fashion trends** from Google Trends data. I've been into luxury brands for much longer than I've been writing Java, so this one is personal. I grew up in Kuwait and live in Bengaluru now, and I'm looking for my next **backend or full-stack role**.
 
 <p align="center">______________________________</p>
 
@@ -66,14 +65,14 @@ These days I'm building a **luxury fashion trend intelligence platform**, where 
 
 | | project | what it does |
 |:-:|:--|:--|
-| <img src="./icons/sparkle.png" height="22" align="top" /> | [**Luxury Trend Intelligence Platform**](https://github.com/sanjanaanilmenon/luxury-trend-forecasting) <br><small><small>Java 21 · Spring Boot · PostgreSQL · Flyway · JWT</small></small> | Spots luxury fashion trends that last, not one-week spikes, using trend scoring, anchor-term rescaling and rolling-baseline spike detection. Secure backend with JWT auth, per-user data isolation and a pluggable data-provider layer. *In progress* |
+| <img src="./icons/sparkle.png" height="22" align="top" /> | [**Luxury Trend Intelligence Platform**](https://github.com/sanjanaanilmenon/luxury-trend-forecasting) <br><small>Java 21 · Spring Boot · PostgreSQL · Flyway · JWT</small> | Spots luxury fashion trends that last, not one-week spikes, using trend scoring, anchor-term rescaling and rolling-baseline spike detection. Secure backend with JWT auth, per-user data isolation and a pluggable data-provider layer. *In progress* |
 
 <p align="center">______________________________</p>
 
 ### <img src="./icons/sprout.png" height="24" align="top" />&nbsp; growth log
 
 <p align="center">
-  <img height="165" src="https://github-stats-extended.vercel.app/api?username=sanjanaanilmenon&show_icons=true&hide_border=true&hide_rank=true&border_radius=8&bg_color=1E1A2E&title_color=F2A7C9&icon_color=7FD8C4&text_color=E6DDF5" alt="GitHub stats" />
+   <img height="165" src="https://github-stats-extended.vercel.app/api?username=sanjanaanilmenon&show_icons=true&hide_border=true&hide_rank=true&border_radius=8&bg_color=1E1A2E&title_color=F2A7C9&icon_color=7FD8C4&text_color=E6DDF5" alt="GitHub stats" />
   <img height="165" src="https://streak-stats.demolab.com?user=sanjanaanilmenon&hide_border=true&border_radius=8&background=1E1A2E&ring=F2A7C9&fire=E8707E&currStreakLabel=F2A7C9&sideLabels=C8A2E0&currStreakNum=E6DDF5&sideNums=E6DDF5&dates=9C8FB5&stroke=3A2F55" alt="streak stats" />
 </p>
 
