@@ -86,4 +86,4 @@ These days I'm building a **luxury fashion trend intelligence platform**, where 
   <a href="https://www.linkedin.com/in/sanjana-anil-menon">LinkedIn</a> · <a href="mailto:sanju.menon16@gmail.com">E-Mail</a> · Bengaluru, India<br/>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=90&color=0:C8A2E0,50:F2A7C9,100:7FD8C4&section=footer" width="100%" alt="" />
+<img src="./footer.svg" width="100%"/>
