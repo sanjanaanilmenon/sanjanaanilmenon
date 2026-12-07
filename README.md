@@ -1,7 +1,9 @@
 <!-- Header banner: upload your image to this repo as header.png -->
 <img src="./header.png" width="100%" alt="pixel art desk with a computer, plants and mushrooms" />
 
-<h1 align="center">Sanjana</h1>
+<p align="center">
+  <img src="./name.png" width="70%" alt="Sanjana Anil Menon" />
+</p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&pause=1200&color=F2A7C9&center=true&vCenter=true&width=520&lines=Java+%C2%B7+Spring+Boot+%C2%B7+React" alt="typing intro" />
@@ -17,9 +19,9 @@
 
 ### <img src="./icons/mushroom.png" height="24" align="top" />&nbsp; whoami
 
-I'm **Sanjana**, a backend engineer who spent **2 years at Oracle** building modules for **NetSuite Analytics Warehouse**. I like systems that are secure, well-tested and quietly reliable.
+I'm **Sanjana**, a backend engineer who spent **2 years at Oracle** building modules for **NetSuite Analytics Warehouse**. I like systems that are secure and well tested.
 
-These days I'm building a **luxury fashion trend intelligence platform**, where my two worlds (code and couture) meet. Third-culture kid: grew up in Kuwait, now in Bengaluru. Open to **backend and full-stack roles**.
+These days I'm building a **luxury fashion trend intelligence platform**, where my two worlds (code and couture) meet. Third-culture kid: grew up in Kuwait, now in Bengaluru. Open to **backend and full-stack roles** 🍄.
 
 <p align="center">______________________________</p>
 
@@ -64,23 +66,15 @@ These days I'm building a **luxury fashion trend intelligence platform**, where 
 
 | | project | what it does |
 |:-:|:--|:--|
-| <img src="./icons/sparkle.png" height="22" align="top" /> | [**Luxury Trend Intelligence Platform**](https://github.com/sanjanaanilmenon/luxury-trend-forecasting) <br><sub>Java 21 · Spring Boot · PostgreSQL · Flyway · JWT</sub> | Spots luxury fashion trends that last, not one-week spikes, using trend scoring, anchor-term rescaling and rolling-baseline spike detection. Secure backend with JWT auth, per-user data isolation and a pluggable data-provider layer. *In progress* |
+| <img src="./icons/sparkle.png" height="22" align="top" /> | [**Luxury Trend Intelligence Platform**](https://github.com/sanjanaanilmenon/luxury-trend-forecasting) <br><small><small>Java 21 · Spring Boot · PostgreSQL · Flyway · JWT</small></small> | Spots luxury fashion trends that last, not one-week spikes, using trend scoring, anchor-term rescaling and rolling-baseline spike detection. Secure backend with JWT auth, per-user data isolation and a pluggable data-provider layer. *In progress* |
 
 <p align="center">______________________________</p>
 
 ### <img src="./icons/sprout.png" height="24" align="top" />&nbsp; growth log
 
 <p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=sanjanaanilmenon&bg_color=1E1A2E&color=E6DDF5&line=F2A7C9&point=7FD8C4&area=true&area_color=C8A2E0&hide_border=true&radius=8" alt="contribution graph" />
-</p>
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sanjanaanilmenon&show_icons=true&hide_border=true&hide_rank=true&border_radius=8&bg_color=1E1A2E&title_color=F2A7C9&icon_color=7FD8C4&text_color=E6DDF5" alt="GitHub stats" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=sanjanaanilmenon&show_icons=true&hide_border=true&hide_rank=true&border_radius=8&bg_color=1E1A2E&title_color=F2A7C9&icon_color=7FD8C4&text_color=E6DDF5" alt="GitHub stats" />
   <img height="165" src="https://streak-stats.demolab.com?user=sanjanaanilmenon&hide_border=true&border_radius=8&background=1E1A2E&ring=F2A7C9&fire=E8707E&currStreakLabel=F2A7C9&sideLabels=C8A2E0&currStreakNum=E6DDF5&sideNums=E6DDF5&dates=9C8FB5&stroke=3A2F55" alt="streak stats" />
-</p>
-
-<p align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sanjanaanilmenon&layout=compact&hide_border=true&border_radius=8&bg_color=1E1A2E&title_color=F2A7C9&text_color=E6DDF5" alt="top languages" />
 </p>
 
 <p align="center">______________________________</p>
@@ -88,9 +82,8 @@ These days I'm building a **luxury fashion trend intelligence platform**, where 
 ### <img src="./icons/letter.png" height="24" align="top" />&nbsp; say hi
 
 <p align="center">
-  <b>let's build something</b><br/>
-  <a href="https://www.linkedin.com/in/sanjana-anil-menon">LinkedIn</a> · <a href="mailto:sanju.menon16@gmail.com">sanju.menon16@gmail.com</a> · Bengaluru, India<br/>
-  <sub>powered by clean architecture, good tests and an unreasonable love for well-made things</sub>
+  <b>let's connect !!</b><br/>
+  <a href="https://www.linkedin.com/in/sanjana-anil-menon">LinkedIn</a> · <a href="mailto:sanju.menon16@gmail.com">E-Mail</a> · Bengaluru, India<br/>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=90&color=0:C8A2E0,50:F2A7C9,100:7FD8C4&section=footer" width="100%" alt="" />
